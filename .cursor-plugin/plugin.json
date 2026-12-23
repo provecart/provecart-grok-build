@@ -1,0 +1,31 @@
+{
+  "name": "provecart-precheck",
+  "version": "1.0.0",
+  "description": "Verify user-authorized proposed carts, bookings, reservations, digital-service charges, and invoices against confirmed requirements before payment.",
+  "author": {
+    "name": "ProveCart",
+    "url": "https://provecart.com"
+  },
+  "homepage": "https://provecart.com/mcp",
+  "repository": "https://github.com/provecart/provecart-grok-build",
+  "license": "MIT-0",
+  "keywords": [
+    "provecart",
+    "provecart precheck"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "PROVECART_API_KEY": {
+        "type": "string",
+        "title": "ProveCart API key",
+        "description": "Your authorized ProveCart verification key from https://provecart.com/builders."
+      }
+    },
+    "required": [
+      "PROVECART_API_KEY"
+    ]
+  },
+  "mcpServers": "mcp.json",
+  "logo": "https://provecart.com/provecart-checked-by-badge.png"
+}
